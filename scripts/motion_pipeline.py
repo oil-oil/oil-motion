@@ -336,8 +336,8 @@ def extract_frames(args: argparse.Namespace) -> dict[str, Any]:
                 "-an",
                 "-vf",
                 build_video_filter(args),
-                "-vsync",
-                "0",
+                "-fps_mode",
+                "passthrough",
                 str(raw / "frame_%05d.png"),
             ]
         )
